@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Burguer · Tambaú</title>
+<meta name="description" content="Master Burguer em Tambaú, João Pessoa. Aberto todos os dias, das 18h às 23h. Peça pelo cardápio online ou pelo WhatsApp.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://masterburguertambau.com.br/">
+<!-- Pré-visualização ao compartilhar o link (WhatsApp/Instagram).
+     As URLs precisam ser completas: a imagem só aparece depois que o domínio estiver no ar. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Master Burguer">
+<meta property="og:title" content="Master Burguer · Tambaú">
+<meta property="og:description" content="Todos os dias, das 18h às 23h. Peça pelo cardápio online ou pelo WhatsApp.">
+<meta property="og:url" content="https://masterburguertambau.com.br/">
+<meta property="og:image" content="https://masterburguertambau.com.br/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Master Burguer · Tambaú, João Pessoa · Todos os dias, das 18h às 23h">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<!-- Fontes servidas pelo próprio site (sem depender do Google Fonts) -->
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Dados estruturados: ajudam o Google a exibir horário, endereço e telefone na busca -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Master Burguer",
+  "description": "Burgers, sanduíches e batatas em Tambaú, João Pessoa.",
+  "url": "https://masterburguertambau.com.br/",
+  "logo": "https://masterburguertambau.com.br/logo-1200.jpg",
+  "image": [
+    "https://masterburguertambau.com.br/logo-1200.jpg",
+    "https://masterburguertambau.com.br/og.jpg"
+  ],
+  "telephone": "+55 83 98753-7366",
+  "servesCuisine": ["Hambúrguer", "Sanduíches", "Lanches"],
+  "hasMenu": "https://app.cardapioweb.com/master__burguer",
+  "acceptsReservations": false,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Almirante Tamandaré, 100 - Tambaú",
+    "addressLocality": "João Pessoa",
+    "addressRegion": "PB",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "18:00",
+    "closes": "23:00"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/masterburguertambau/",
+    "https://www.ifood.com.br/delivery/joao-pessoa-pb/master-burguer-tambau/a7a8634b-5ed5-4767-b5a4-33cb147d5105"
+  ]
+}
+</script>
+<style>
+  /* Inter é variável: um arquivo cobre os pesos 400 a 700. Subconjunto latino (inclui á, ã, ç, é...) */
+  @font-face{
+    font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;
+    src:url(fonts/inter-latin.woff2) format("woff2");
+  }
+  @font-face{
+    font-family:"Archivo Black";font-style:normal;font-weight:400;font-display:swap;
+    src:url(fonts/archivo-black-latin.woff2) format("woff2");
+  }
+  :root{
+    --bg:#000;
+    --card:#111;
+    --card-2:#181818;
+    --line:#262626;
+    --red:#e30613;
+    --yellow:#ffcc1a;
+    --text:#f5f5f5;
+    --muted:#a3a3a3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg)}
+  body{
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--text);
+    min-height:100vh;
+    display:flex;justify-content:center;
+    padding:40px 18px 28px;
+    background:
+      radial-gradient(520px 340px at 50% 0%, rgba(227,6,19,.28), transparent 70%),
+      radial-gradient(420px 260px at 50% 100%, rgba(255,204,26,.08), transparent 70%),
+      var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
+
+  .logo{
+    width:168px;height:168px;border-radius:50%;
+    overflow:hidden;
+    box-shadow:0 0 0 3px rgba(255,204,26,.12), 0 10px 50px rgba(227,6,19,.45);
+    animation:pop .6s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  .logo img{width:100%;height:100%;display:block;transform:scale(1.06)}
+
+  h1{
+    font-family:"Archivo Black",Impact,sans-serif;
+    font-size:clamp(22px, 8vw, 30px);letter-spacing:.5px;text-transform:uppercase;
+    text-align:center;text-wrap:balance;
+    margin-top:18px;line-height:1;
+  }
+  h1 span{color:var(--yellow)}
+  .tagline{color:var(--muted);font-size:14px;margin-top:8px;text-align:center;text-wrap:balance}
+
+  .status{
+    margin-top:14px;display:inline-flex;align-items:center;gap:8px;
+    padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;
+    background:var(--card);border:1px solid var(--line);
+  }
+  .status .dot{width:9px;height:9px;border-radius:50%;background:#666}
+  .status.open .dot{background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:pulse 1.8s infinite}
+  .status.open{color:#86efac}
+  .status.closed .dot{background:var(--red)}
+  .status.closed{color:#fca5a5}
+
+  nav{width:100%;margin-top:26px;display:flex;flex-direction:column;gap:12px}
+  .btn{
+    display:flex;align-items:center;gap:14px;
+    width:100%;padding:16px 18px;border-radius:16px;
+    text-decoration:none;color:var(--text);
+    background:var(--card);border:1px solid var(--line);
+    font-weight:600;font-size:16px;
+    transition:transform .15s ease, border-color .15s ease, background .15s ease;
+    animation:rise .5s ease both;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  .btn .ico{
+    flex:none;width:40px;height:40px;border-radius:12px;
+    display:grid;place-items:center;background:#1f1f1f;color:var(--yellow);
+  }
+  .btn .ico svg{width:22px;height:22px}
+  .btn .txt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+  .btn .txt small{font-weight:400;font-size:12.5px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
+  .btn .arrow{color:#555;flex:none}
+
+  .btn.primary{
+    background:var(--yellow);color:#111;border-color:var(--yellow);
+    box-shadow:0 8px 30px rgba(255,204,26,.25);
+  }
+  .btn.primary .ico{background:#111;color:var(--yellow)}
+  .btn.primary .txt small{color:#3d3200}
+  .btn.primary .arrow{color:#111}
+
+  .btn.ifood{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 8px 28px rgba(227,6,19,.28)}
+  .btn.ifood .ico{background:rgba(0,0,0,.28);color:#fff}
+  .btn.ifood .txt small{color:#ffd6d8}
+  .btn.ifood .arrow{color:#fff}
+
+  nav .btn:nth-child(1){animation-delay:.05s}
+  nav .btn:nth-child(2){animation-delay:.12s}
+  nav .btn:nth-child(3){animation-delay:.19s}
+  nav .btn:nth-child(4){animation-delay:.26s}
+  nav .btn:nth-child(5){animation-delay:.33s}
+
+  .info{
+    width:100%;margin-top:22px;padding:16px 18px;border-radius:16px;
+    background:var(--card);border:1px solid var(--line);
+    display:grid;gap:12px;font-size:14px;
+  }
+  .info div{display:flex;gap:12px;align-items:flex-start}
+  .info svg{width:18px;height:18px;color:var(--red);flex:none;margin-top:1px}
+  .info b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:700;margin-bottom:2px}
+
+  footer{margin-top:28px;font-size:12px;color:#8a8a8a;text-align:center;text-wrap:balance}
+  footer a{color:#a3a3a3;text-decoration:none}
+  footer a:hover{color:var(--yellow)}
+
+  @keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+  /* Efeito de hover só onde existe mouse (no toque ele ficava "preso" no botão) */
+  @media (hover:hover){
+    .btn:hover{transform:translateY(-2px);border-color:#3a3a3a;background:var(--card-2)}
+    .btn.primary:hover{background:#ffd640;border-color:#ffd640}
+    .btn.ifood:hover{background:#f01422;border-color:#f01422}
+  }
+
+  /* Telas muito estreitas (Galaxy Fold fechado, iPhone SE 1ª geração) */
+  @media (max-width:340px){
+    body{padding:28px 14px 24px}
+    .logo{width:144px;height:144px}
+    .btn{padding:14px;gap:12px}
+    .btn .ico{width:36px;height:36px;border-radius:10px}
+    .btn .txt small{font-size:12px}
+    .info{padding:14px}
+  }
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><img src="logo.webp" fetchpriority="high" alt="Logo Master Burguer" width="168" height="168"></div>
+  <h1>Master <span>Burguer</span></h1>
+  <p class="tagline">Burgers, sanduíches e batatas · Tambaú, JP</p>
+  <div class="status" id="status" aria-live="polite"><span class="dot"></span><span id="status-txt">Todos os dias, 18h às 23h</span></div>
+
+  <nav>
+    <a class="btn primary" data-evento="Cardápio" href="https://app.cardapioweb.com/master__burguer" target="_blank" rel="noopener">
+      <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+      <span class="txt">Fazer pedido<small>Veja o cardápio e peça online</small></span>
+      <svg aria-hidden="true" class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+
+    <a class="btn ifood" data-evento="iFood" href="https://www.ifood.com.br/delivery/joao-pessoa-pb/master-burguer-tambau/a7a8634b-5ed5-4767-b5a4-33cb147d5105" target="_blank" rel="noopener">
+      <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M8 17.5h7.5l2-5H13l-2-4H8"/><path d="M15 6h3l2 6.5"/><path d="M3 11h5"/></svg></span>
+      <span class="txt">Peça pelo iFood<small>Delivery pelo app</small></span>
+      <svg aria-hidden="true" class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+
+    <a class="btn" data-evento="WhatsApp" href="https://wa.me/5583987537366?text=Ol%C3%A1%2C%20Master%20Burguer!%20Vim%20pelo%20link%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+      <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
+      <span class="txt">WhatsApp<small>(83) 98753-7366</small></span>
+      <svg aria-hidden="true" class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+
+    <a class="btn" data-evento="Instagram" href="https://www.instagram.com/masterburguertambau/" target="_blank" rel="noopener">
+      <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+      <span class="txt">Instagram<small>@masterburguertambau</small></span>
+      <svg aria-hidden="true" class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+
+    <a class="btn" data-evento="Como chegar" href="https://www.google.com/maps/search/?api=1&amp;query=Master%20Burguer%2C%20Av.%20Almirante%20Tamandar%C3%A9%2C%20100%2C%20Tamba%C3%BA%2C%20Jo%C3%A3o%20Pessoa%20-%20PB" target="_blank" rel="noopener">
+      <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></span>
+      <span class="txt">Como chegar<small>Abrir no mapa</small></span>
+      <svg aria-hidden="true" class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
+  </nav>
+
+  <section class="info" aria-label="Informações">
+    <div>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <span><b>Horário</b>Todos os dias, das 18h às 23h</span>
+    </div>
+    <div>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span><b>Endereço</b>Av. Almirante Tamandaré, 100 · Tambaú, João&nbsp;Pessoa&nbsp;-&nbsp;PB</span>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year">2026</span> Master Burguer&nbsp;· feito por Data&nbsp;Leveling
+  </footer>
+</main>
+
+<script>
+  // Status aberto/fechado no fuso de João Pessoa (UTC-3, sem horário de verão)
+  (function () {
+    var OPEN = 18, CLOSE = 23;
+    var el = document.getElementById('status');
+    var txt = document.getElementById('status-txt');
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function horaLocal() {
+      try {
+        var p = new Intl.DateTimeFormat('pt-BR', {
+          timeZone: 'America/Fortaleza', hour: '2-digit', minute: '2-digit', hour12: false
+        }).formatToParts(new Date());
+        var h = +p.find(function (x) { return x.type === 'hour'; }).value % 24;
+        var m = +p.find(function (x) { return x.type === 'minute'; }).value;
+        return h + m / 60;
+      } catch (e) {
+        var d = new Date();
+        return ((d.getUTCHours() - 3 + 24) % 24) + d.getUTCMinutes() / 60;
+      }
+    }
+
+    function atualiza() {
+      var h = horaLocal();
+      var aberto = h >= OPEN && h < CLOSE;
+      el.classList.toggle('open', aberto);
+      el.classList.toggle('closed', !aberto);
+      if (aberto) {
+        var falta = CLOSE - h;
+        txt.textContent = falta <= 0.5 ? 'Aberto agora · fecha em breve' : 'Aberto agora · até 23h';
+      } else {
+        txt.textContent = h < OPEN ? 'Fechado · abre hoje às 18h' : 'Fechado · abre amanhã às 18h';
+      }
+    }
+    atualiza();
+    setInterval(atualiza, 60000);
+
+    // Conta cliques em cada botão (Vercel Web Analytics; sem efeito fora da Vercel)
+    document.querySelector('nav').addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-evento]');
+      if (a && window.va) window.va('event', { name: 'Clique: ' + a.getAttribute('data-evento') });
+    });
+  })();
+</script>
+<!-- Vercel Web Analytics: ative em Vercel > projeto > Analytics. Localmente este script não carrega, e tudo bem. -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
